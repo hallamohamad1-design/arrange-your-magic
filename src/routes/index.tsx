@@ -378,9 +378,7 @@ function CyberRevisionPage() {
             <div className="brand-mark">🛡</div>
             <div className="brand-chip">Cyber Revision</div>
           </div>
-          <h1>
-            Lectures 1–4 · <span className="accent">Practice Set</span>
-          </h1>
+          <h1>General Cyber Revision</h1>
           <div className="sub-row">
             <span className="sub-chip chip-a">CH-1 · Computers &amp; Networks</span>
             <span className="sub-chip chip-b">SEC-1 · Basics of Encryption</span>
@@ -459,7 +457,7 @@ function CyberRevisionPage() {
         </div>
         <div id="essayContainer"></div>
 
-        <footer className="credit">Cyber Revision · Lectures 1–4</footer>
+        <footer className="credit">General Cyber Revision · writ made by halla mohamed</footer>
       </div>
     </div>
   );
