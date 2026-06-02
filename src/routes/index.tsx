@@ -458,11 +458,11 @@ function CyberRevisionPage() {
         </div>
 
         <div className="section-divider essay-head">
-          <span>✍ Essay Questions · Lectures 1–4</span>
+          <span>Written Response · Lectures 1–4</span>
         </div>
         <div id="essayContainer"></div>
 
-        <footer className="credit">General Cyber Revision · writ made by halla mohamed</footer>
+        <footer className="credit">General Cyber Revision — prepared by Halla Mohamed</footer>
       </div>
     </div>
   );
