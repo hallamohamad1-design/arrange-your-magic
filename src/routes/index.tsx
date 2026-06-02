@@ -375,22 +375,27 @@ function CyberRevisionPage() {
       <div className="container">
         <header>
           <div className="brand-row">
-            <div className="brand-mark">🛡</div>
-            <div className="brand-chip">Cyber Revision</div>
+            <div className="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </div>
+            <div className="brand-chip">Cybersecurity · Revision Suite</div>
           </div>
-          <h1>General Cyber Revision</h1>
+          <h1>General Cyber <span className="accent">Revision</span></h1>
           <div className="sub-row">
-            <span className="sub-chip chip-a">CH-1 · Computers &amp; Networks</span>
-            <span className="sub-chip chip-b">SEC-1 · Basics of Encryption</span>
-            <span className="sub-chip chip-c">CH-2 · CIA Triad</span>
-            <span className="sub-chip chip-a">SEC-2 · Classical Ciphers</span>
+            <span className="sub-chip chip-a">Computers &amp; Networks</span>
+            <span className="sub-chip chip-b">Encryption Basics</span>
+            <span className="sub-chip chip-c">CIA Triad</span>
+            <span className="sub-chip chip-a">Classical Ciphers</span>
           </div>
           <div className="info-banner">
-            <strong>Revision pack:</strong> structured MCQs, True/False, fill-in, and matching
-            questions covering the first four lectures — computers &amp; networks fundamentals,
-            encryption basics, the CIA triad, and advanced classical ciphers (ROT13, Playfair).
-            Each question includes a worked explanation. Written essay prompts with model answers
-            follow at the bottom.
+            <strong>Overview —</strong> a structured practice set spanning multiple-choice,
+            true/false, fill-in, and matching questions across the first four lectures:
+            computer &amp; network fundamentals, encryption basics, the CIA triad, and
+            classical ciphers (ROT13 and Playfair). Each item is paired with a worked
+            explanation, followed by written-response prompts with model answers.
           </div>
         </header>
 
@@ -453,11 +458,11 @@ function CyberRevisionPage() {
         </div>
 
         <div className="section-divider essay-head">
-          <span>✍ Essay Questions · Lectures 1–4</span>
+          <span>Written Response · Lectures 1–4</span>
         </div>
         <div id="essayContainer"></div>
 
-        <footer className="credit">General Cyber Revision · writ made by halla mohamed</footer>
+        <footer className="credit">General Cyber Revision — prepared by Halla Mohamed</footer>
       </div>
     </div>
   );
