@@ -270,7 +270,7 @@ function CyberRevisionPage() {
         {/* Scorebar */}
         <div className="scorebar">
           <div className="sb-box">
-            <div className="sb-val red">{stats.correct}</div>
+            <div className="sb-val red">{pct}%</div>
             <div className="sb-lbl">Score</div>
           </div>
           <div className="sb-box">
